@@ -14,4 +14,19 @@ netstat -tulpn
 
 kafka-manager 9000
 zookeeper 2181
+
+
+### Zookeeper
+>bin/zookeeper-server-start.sh -daemon config/zookeeper.properties
+
+
+### Kafka Server
+> bin/kafka-server-start.sh config/server.properties
  
+
+###kafka-manager
+
+> bin/kafka-manager -Dconfig.file=/opt/kafka-manager-1.3.3.8/conf/application.conf
+
+
+
