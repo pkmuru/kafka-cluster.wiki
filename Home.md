@@ -24,7 +24,7 @@ zookeeper 2181
 > bin/kafka-server-start.sh config/server.properties
  
 
-###kafka-manager
+### kafka-manager
 
 > bin/kafka-manager -Dconfig.file=/opt/kafka-manager-1.3.3.8/conf/application.conf
 
